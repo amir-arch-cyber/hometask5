@@ -122,3 +122,84 @@
     color:white;
     font-weight:600;
 }
+.medicine{
+    width: 100%;
+    padding: 100px 0;
+    background: #fafafa;
+}
+
+.title{
+    text-align: center;
+}
+
+.title h2{
+    font-size: 48px;
+    color: #252B42;
+    margin-bottom: 20px;
+}
+
+.title p{
+    color: #737373;
+    line-height: 25px;
+}
+
+.cards{
+    width: 80%;
+    margin: 80px auto 0;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.card{
+    width: 320px;
+}
+
+.card-top{
+    background: #8EC2F2;
+    height: 120px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding-left: 40px;
+    border-radius: 8px 8px 0 0;
+}
+
+.circle{
+    width: 60px;
+    height: 60px;
+    background: white;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 24px;
+}
+
+.card-top p{
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.card-bottom{
+    border: 1px solid #A9D6FF;
+    padding: 30px;
+    background: white;
+    border-radius: 0 0 8px 8px;
+}
+
+.card-bottom p{
+    color: #737373;
+    margin-bottom: 15px;
+    line-height: 25px;
+}
+
+.card-bottom h4{
+    color: #23A6F0;
+    margin-top: 20px;
+}
