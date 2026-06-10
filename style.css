@@ -435,3 +435,95 @@
     font-size:18px;
     font-weight:600;
 }
+.subscribe{
+    width:100%;
+    height:220px;
+    background:#252B42;
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+}
+
+.subscribe h2{
+    color:white;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.subscribe p{
+    color:white;
+    line-height:22px;
+}
+
+.email-box{
+    display:flex;
+}
+
+.email-box input{
+    width:230px;
+    height:50px;
+    border:none;
+    border-radius:5px 0 0 5px;
+    padding-left:18px;
+}
+
+.email-box button{
+    width:100px;
+    height:50px;
+    border:none;
+    border-radius:0 5px 5px 0;
+    background:#23A6F0;
+    color:white;
+}
+
+.footer{
+    width:100%;
+    padding:70px 0;
+    background:white;
+
+    display:flex;
+    justify-content:center;
+    gap:90px;
+}
+
+.footer-box{
+    width:170px;
+}
+
+.footer-box h3{
+    color:#252B42;
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.footer-box p{
+    color:#737373;
+    margin-bottom:15px;
+}
+
+.social{
+    display:flex;
+    gap:20px;
+    margin-top:20px;
+}
+
+.social p{
+    color:#23A6F0;
+    font-size:24px;
+    font-weight:700;
+}
+
+.copy{
+    height:55px;
+    background:#fafafa;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.copy p{
+    color:#737373;
+    font-weight:600;
+}
