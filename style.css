@@ -527,3 +527,143 @@
     color:#737373;
     font-weight:600;
 }
+@media (max-width:510px){
+
+    .header{
+        width:95%;
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .header button{
+        width:160px;
+        height:45px;
+    }
+
+    .content{
+        width:95%;
+        flex-direction:column;
+        gap:40px;
+        text-align:center;
+    }
+
+    .left h1{
+        font-size:35px;
+        line-height:45px;
+    }
+
+    .text{
+        font-size:18px;
+        line-height:28px;
+    }
+
+    .btns{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .blue,
+    .white{
+        width:220px;
+    }
+
+    .form{
+        width:100%;
+        padding:25px;
+    }
+
+    .cards{
+        width:95%;
+        flex-direction:column;
+        align-items:center;
+        gap:25px;
+    }
+
+    .card{
+        width:100%;
+    }
+
+    .review-cards{
+        width:95%;
+        flex-direction:column;
+        align-items:center;
+        gap:25px;
+    }
+
+    .review-card{
+        width:100%;
+        height:auto;
+    }
+
+    .faq-cards{
+        width:95%;
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    .faq-card{
+        width:100%;
+    }
+
+    .pricing-cards{
+        width:95%;
+        flex-direction:column;
+        gap:25px;
+    }
+
+    .price-card,
+    .center{
+        width:100%;
+        height:auto;
+    }
+
+    .subscribe{
+        height:auto;
+        padding:40px 20px;
+        flex-direction:column;
+        text-align:center;
+        gap:25px;
+    }
+
+    .subscribe h2{
+        font-size:28px;
+    }
+
+    .email-box{
+        width:100%;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .email-box input,
+    .email-box button{
+        width:100%;
+        border-radius:5px;
+    }
+
+    .footer{
+        flex-direction:column;
+        align-items:center;
+        text-align:center;
+        gap:35px;
+    }
+
+    .footer-box{
+        width:100%;
+    }
+
+    .social{
+        justify-content:center;
+    }
+
+    .copy{
+        padding:15px;
+        text-align:center;
+    }
+}
