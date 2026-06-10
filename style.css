@@ -203,3 +203,58 @@
     color: #23A6F0;
     margin-top: 20px;
 }
+.reviews{
+    width:100%;
+    background:#fafafa;
+    padding:100px 0;
+}
+
+.review-title{
+    text-align:center;
+}
+
+.review-title h2{
+    font-size:54px;
+    color:#252B42;
+    margin-bottom:20px;
+}
+
+.review-title p{
+    color:#737373;
+    line-height:25px;
+}
+
+.review-cards{
+    width:80%;
+    margin:80px auto 0;
+
+    display:flex;
+    justify-content:space-between;
+}
+
+.review-card{
+    width:350px;
+    height:300px;
+    border:1px solid #e0e0e0;
+    border-radius:5px;
+    padding:30px;
+    background:white;
+}
+
+.stars{
+    font-size:24px;
+}
+
+.review-text{
+    margin-top:20px;
+    color:#737373;
+    font-size:20px;
+    line-height:40px;
+}
+
+.review-card img{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    margin-top:15px;
+}
