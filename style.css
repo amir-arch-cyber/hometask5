@@ -258,3 +258,59 @@
     border-radius:50%;
     margin-top:15px;
 }
+.faq{
+    width:100%;
+    background:#fafafa;
+    padding:100px 0;
+}
+
+.faq-title{
+    text-align:center;
+}
+
+.faq-title h2{
+    font-size:42px;
+    color:#252B42;
+}
+
+.faq-title p{
+    color:#737373;
+    margin-top:15px;
+    line-height:22px;
+}
+
+.faq-cards{
+    width:75%;
+    margin:80px auto 0;
+
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+}
+
+.faq-card{
+    background:white;
+    border-radius:8px;
+    padding:25px;
+
+    display:flex;
+    gap:20px;
+}
+
+.arrow{
+    color:#23A6F0;
+    font-size:35px;
+    line-height:20px;
+}
+
+.faq-card h3{
+    color:#252B42;
+    font-size:16px;
+    line-height:24px;
+}
+
+.faq-card p{
+    color:#737373;
+    margin-top:10px;
+    line-height:22px;
+}
